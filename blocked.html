@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stay Focused</title>
+  <link rel="stylesheet" href="blocked.css" />
+</head>
+
+<body class="focus-blocker-page">
+
+  <!-- Animated Background -->
+  <div class="focus-blocker-background">
+
+    <!-- Soft Glow Orbs -->
+    <div class="focus-blocker-gradient-1"></div>
+    <div class="focus-blocker-gradient-2"></div>
+    <div class="focus-blocker-gradient-3"></div>
+
+    <!-- Floating Bubbles -->
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <span class="bubble b5"></span>
+
+    <!-- Meteors -->
+    <span class="meteor m1"></span>
+    <span class="meteor m2"></span>
+    <span class="meteor m3"></span>
+
+    <!-- Network Lines -->
+    <div class="network">
+      <span class="dot d1"></span>
+      <span class="dot d2"></span>
+      <span class="dot d3"></span>
+      <span class="dot d4"></span>
+      <span class="dot d5"></span>
+      <span class="line l1"></span>
+      <span class="line l2"></span>
+      <span class="line l3"></span>
+    </div>
+
+  </div>
+
+  <!-- Main Card -->
+  <div class="focus-blocker-container">
+    <div class="focus-blocker-content">
+
+      <div class="focus-blocker-icon">🚫</div>
+
+      <p class="focus-blocker-label">Focus session active</p>
+      <h1 class="focus-blocker-title">Stay focused.</h1>
+
+      <p class="focus-blocker-description">
+        This website is blocked while your focus session is running.
+      </p>
+
+      <div class="focus-blocker-timer-box">
+        <div class="focus-blocker-timer-label">Time remaining</div>
+        <div id="blockedTimer" class="focus-blocker-timer">25:00</div>
+      </div>
+
+      <div class="focus-blocker-hint">
+        <h2>Try this instead</h2>
+        <p>Return to your task. Distraction is temporarily blocked until the timer ends.</p>
+      </div>
+
+      <div class="focus-blocker-status">
+        <span class="focus-blocker-badge">Timer running</span>
+        <span class="focus-blocker-badge muted">Blocked mode</span>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+<script src="blocked.js" defer></script>
+</html>

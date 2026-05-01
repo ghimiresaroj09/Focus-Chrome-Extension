@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Work",
+  "version": "1.0.0",
+  "description": "Focus Work — block distracting websites during focus sessions.",
+  "permissions": ["storage", "tabs", "webRequest", "alarms", "declarativeNetRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "assets/focus.png",
+    "48": "assets/focus.png",
+    "128": "assets/focus.png"
+  }
+}

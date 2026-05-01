@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Work</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="popup-body">
+  <main class="popup-shell">
+    <header class="popup-header">
+      <p class="eyebrow">Focus Work</p>
+      <h1>Stay on task.</h1>
+      <p class="subtext">Block distracting sites during a custom focus session.</p>
+    </header>
+
+    <section class="timer-card">
+      <div class="timer-label">Remaining Time</div>
+      <div id="timer" class="timer">25:00</div>
+      <div id="sessionStatus" class="status-pill">Session inactive</div>
+    </section>
+
+    <section class="control-card">
+      <label class="field-label">Session length</label>
+      <div class="duration-control">
+        <button id="durationDecrementLarge" type="button" class="duration-btn-large" aria-label="Decrease by 10 minutes">−10</button>
+        <button id="durationDecrement" type="button" class="duration-btn" aria-label="Decrease session length">−</button>
+        <div class="duration-display">
+          <span id="durationValue">25</span>
+          <span class="duration-unit">min</span>
+        </div>
+        <button id="durationIncrement" type="button" class="duration-btn" aria-label="Increase session length">+</button>
+        <button id="durationIncrementLarge" type="button" class="duration-btn-large" aria-label="Increase by 10 minutes">+10</button>
+      </div>
+    </section>
+
+    <section class="control-card">
+      <label class="field-label" for="siteInput">Block a website</label>
+      <div class="input-row">
+        <input id="siteInput" type="text" placeholder="youtube.com" autocomplete="off" />
+        <button id="addSiteButton" type="button">Add</button>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="list-card">
+      <div class="list-header">
+        <h2>Blocked Websites</h2>
+        <span id="blockedCount" class="count">0</span>
+      </div>
+      <ul id="blockedList" class="blocked-list"></ul>
+    </section>
+
+    <section class="actions">
+      <button id="startButton" class="primary" type="button">Start Focus Session</button>
+      <button id="stopButton" class="secondary" type="button">Stop Session</button>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
